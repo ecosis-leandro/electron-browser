@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electron Browser</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <form id="nav-form" class="nav-form">
+        <input id="url-input" type="text" placeholder="Digite uma URL (ex.: example.com)" required />
+        <button type="submit">Ir</button>
+      </form>
+
+      <label class="toggle">
+        <input id="bypass-toggle" type="checkbox" />
+        <span>Ativar bypass X-Frame-Options / frame-ancestors</span>
+      </label>
+    </header>
+
+    <p id="status" class="status">Pronto.</p>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

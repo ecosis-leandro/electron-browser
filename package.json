@@ -1,0 +1,18 @@
+{
+  "name": "electron-browser",
+  "version": "1.0.0",
+  "description": "Browser simples em Electron com bypass opcional de X-Frame-Options e frame-ancestors",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "electron",
+    "browser"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
